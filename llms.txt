@@ -1,0 +1,24 @@
+# Webs and tilting modules
+
+> Seventeen lectures by Daniel Tubbenhauer on tilting modules over arbitrary fields and their diagrammatics. Version 1.0, 28 December 2026.
+
+## Reading
+
+- [Guide](https://raw.githubusercontent.com/dtubbenhauer/webs-tilting/main/AI_README.md)
+- [Full Markdown](https://raw.githubusercontent.com/dtubbenhauer/webs-tilting/main/ai/paper.md)
+- [Individual lectures](https://github.com/dtubbenhauer/webs-tilting/blob/main/ai/lectures/README.md)
+- [PDF with all diagrams](https://raw.githubusercontent.com/dtubbenhauer/webs-tilting/main/Webs_tilting.pdf)
+- [LaTeX and TikZ](https://raw.githubusercontent.com/dtubbenhauer/webs-tilting/main/paper/main.tex)
+
+## Looking up a result
+
+- [Theorem index](https://github.com/dtubbenhauer/webs-tilting/blob/main/ai/theorem-index.md)
+- [Statements in JSON](https://raw.githubusercontent.com/dtubbenhauer/webs-tilting/main/ai/theorem-index.json)
+- [Diagram guide](https://github.com/dtubbenhauer/webs-tilting/blob/main/ai/diagrams.md)
+- [Sources and notation](https://github.com/dtubbenhauer/webs-tilting/blob/main/ai/lectures/back.md)
+
+## Calculations and corrections
+
+- [Python checks and recorded outputs](https://github.com/dtubbenhauer/webs-tilting/blob/main/code/README.md)
+- [Project page](https://www.dtubbenhauer.com/web-tilting.html)
+- [Errata](https://github.com/dtubbenhauer/errata)

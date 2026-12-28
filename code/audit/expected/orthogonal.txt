@@ -1,0 +1,4 @@
+3 crossings 64 straightening cases 2408
+4 crossings 256 straightening cases 15816
+5 crossings 1024 straightening cases 94528
+6 crossings 4096 straightening cases 529544

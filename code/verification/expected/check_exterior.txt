@@ -1,0 +1,8 @@
+U1 U2 U1 - U1 is the full three-fold split after merge on all 27 words
+123123 matches on all 729 words, 36 nonzero coordinates
+121323 matches on all 729 words, 48 nonzero coordinates
+121233 matches on all 729 words, 48 nonzero coordinates
+112323 matches on all 729 words, 48 nonzero coordinates
+112233 matches on all 729 words, 57 nonzero coordinates
+SO4 pairing verified by summing over all 256 assignments
+Double negative crossing on (1,3) verified on all 16 inputs

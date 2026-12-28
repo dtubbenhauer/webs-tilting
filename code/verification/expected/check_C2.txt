@@ -1,0 +1,53 @@
+ok    dot adjoint
+ok    thin snake
+ok    green snake
+ok    s form on V
+ok    s form on L
+ok    E_s merge
+ok    E_s thin cap
+ok    E_s green cap
+ok    E_s dot
+ok    F_s merge
+ok    F_s thin cap
+ok    F_s green cap
+ok    F_s dot
+ok    K_s merge
+ok    K_s thin cap
+ok    K_s green cap
+ok    K_s dot
+ok    t form on V
+ok    t form on L
+ok    E_t merge
+ok    E_t thin cap
+ok    E_t green cap
+ok    E_t dot
+ok    F_t merge
+ok    F_t thin cap
+ok    F_t green cap
+ok    F_t dot
+ok    K_t merge
+ok    K_t thin cap
+ok    K_t green cap
+ok    K_t dot
+ok    lens
+ok    thin lollipop
+ok    determinant of two forks
+ok    zero-move composition pairing
+ok    S dagger S
+ok    S dagger I
+ok    I dagger I
+ok    zero tests
+ok    inverse mixed crossing
+ok    inverse thin crossing
+ok    braid -
+ok    slide -
+ok    braid +
+ok    slide +
+ok    square of merge-split
+ok    merge-split times cap
+ok    cap times merge-split
+ok    cap square
+ok    step c
+ok    step B
+ok    step D
+ok    step H

@@ -1,0 +1,2 @@
+Passed 6552 Laurent-polynomial column calculations.
+Passed 819 degree and field cases, with 1569 projectors.

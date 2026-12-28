@@ -1,0 +1,2 @@
+quantum dim, subsets ok
+tensor powers n<=7 ok

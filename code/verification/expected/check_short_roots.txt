@@ -1,0 +1,44 @@
+E6 characteristic polynomial X**6 - 5*X**4 + 5*X**2 - 1 at v=1: 3
+E7 characteristic polynomial X**7 - 6*X**5 + 9*X**3 - 3*X at v=1: 2
+E8 characteristic polynomial X**8 - 7*X**6 + 14*X**4 - 8*X**2 + 1 at v=1: 1
+E8: v^8 det D = Phi_60(v) verified.
+2 legs, string labels from 0 to 6
+06 1
+15 -v
+24 v**4
+33 -v**3*(v**2 + 1)
+42 v**6
+51 -v**9
+60 v**10
+3 legs, string labels from 0 to 6
+036 -1
+045 v**2
+054 -v**5
+063 v**6
+126 v**2
+135 -v**3
+153 v**5
+162 -v**7
+216 -v**5
+234 v**6
+243 -v**8
+261 v**10
+306 v**6
+315 v**5
+324 -v**8
+333 v**5*(v - 1)*(v + 1)*(v**2 + 1)
+342 v**8
+351 -v**11
+360 -v**10
+405 -v**7
+423 v**8
+432 -v**10
+450 v**12
+504 v**10
+513 -v**11
+531 v**13
+540 -v**15
+603 -v**10
+612 v**12
+621 -v**15
+630 v**16

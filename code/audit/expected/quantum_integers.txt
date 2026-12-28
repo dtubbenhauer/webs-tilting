@@ -1,0 +1,4 @@
+small binomials, A2 and Hensel ok
+paths A1-10, trees D4-12, E6-8, D4, phi60, cofactors ok
+commutators, induction identities ok
+Lucas and F7 examples ok 148005

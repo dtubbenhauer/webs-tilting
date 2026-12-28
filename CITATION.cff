@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the lecture notes when using the mathematics. The repository contains the source and companion programs."
+type: software
+title: "Companion programs for Webs and tilting modules"
+authors:
+  - family-names: Tubbenhauer
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0001-7265-5047"
+repository-code: "https://github.com/dtubbenhauer/webs-tilting"
+url: "https://www.dtubbenhauer.com/web-tilting.html"
+preferred-citation:
+  type: unpublished
+  title: "Webs and tilting modules"
+  authors:
+    - family-names: Tubbenhauer
+      given-names: Daniel
+      orcid: "https://orcid.org/0000-0001-7265-5047"
+  year: 2026
+  version: "1.0"
+  notes: "Lecture notes. The University of Sydney."
+  url: "https://www.dtubbenhauer.com/web-tilting.html"

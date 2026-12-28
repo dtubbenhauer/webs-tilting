@@ -1,0 +1,13 @@
+digon passed
+rot p vs i passed
+rung passed
+triangle passed
+G passed
+H0 passed
+J passed
+Gram passed
+det I (v**4 + 1)**4
+slide -1 passed
+braid -1 passed
+slide 1 passed
+braid 1 passed

@@ -1,0 +1,15 @@
+invariance 2 7 done
+invariance 3 7 done
+invariance 2 8 done
+invariance 3 8 done
+B det v**38
+matrix (4, 4) upper triangular True diagonal Matrix([[-v, -v, -v**7, -v**15]])
+Matrix([[-v, 0, -v**8, v**8], [0, -v, 0, v**2], [0, 0, -v**7, 0], [0, 0, 0, -v**15]])
+matrix (10, 10) upper triangular True diagonal Matrix([[-v**10, v**2, v**6, -v**6, -1, v**14, v**10, -v**9, v**4, -v**5]])
+manual {3: v**11 - v**9 + v**7, 7: -v**12}
+manual {5: -v**11}
+manual {6: -v**13}
+manual {5: v**14}
+manual {3: -v**16, 7: v**17}
+manual {0: v**16}
+lower triangular True degree 58

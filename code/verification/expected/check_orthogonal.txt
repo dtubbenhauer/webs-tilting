@@ -1,0 +1,3 @@
+N=3: flip and both EF identities on 64 inputs, powers through 6
+N=4: flip and both EF identities on 256 inputs, powers through 8
+N=3: mixed Serre relations on 512 inputs

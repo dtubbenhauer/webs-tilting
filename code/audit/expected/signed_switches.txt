@@ -1,0 +1,2 @@
+checked 512 signed crossings 769 Schur relations
+checked 40960 generator action columns for the signed transpose

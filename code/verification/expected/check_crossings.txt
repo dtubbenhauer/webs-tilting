@@ -1,0 +1,3 @@
+111 6 x 6, 18 nonzero entries, det = v^(-7) times the product of 4 leading coefficients
+222 16 x 16, 92 nonzero entries, det = v^(-46) times the product of 18 leading coefficients
+2121 48 x 48, 710 nonzero entries, det = v^(-166) times the product of 102 leading coefficients

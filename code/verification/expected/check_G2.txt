@@ -1,0 +1,22 @@
+ok   V, dimension 7, including all nonzero divided powers
+ok   H, dimension 8, including all nonzero divided powers
+ok   U, dimension 14, including all nonzero divided powers
+ok   Gram forms, including the zero block and full determinant
+ok   cokernel actions, lift S and kernel embedding
+ok   X, dimension 22, including all nonzero divided powers
+ok   integral splitting of both underlying module sequences and both bubbles
+ok   highest tensor and local pairing in V tensor V
+ok   generic: nine Hom bases, Gram ranks, top dimensions (7, 14)
+ok   F2, q=1: nine Hom bases, Gram ranks, top dimensions (8, 14)
+ok   F3, q=1: nine Hom bases, Gram ranks, top dimensions (7, 21)
+ok   F7, q=1: nine Hom bases, Gram ranks, top dimensions (7, 14)
+ok   characteristic zero, order 4: nine Hom bases, Gram ranks, top dimensions (8, 14)
+ok   characteristic zero, order 6: nine Hom bases, Gram ranks, top dimensions (7, 21)
+ok   characteristic zero, order 24: nine Hom bases, Gram ranks, top dimensions (7, 15)
+ok   F4, order 3: nine Hom bases, Gram ranks, top dimensions (7, 22)
+ok   bilinear and trilinear tables and their integral extensions
+ok   four-ended basis on H, 15 by 15 test determinant v^24
+ok   five-ended basis on H, 51 by 51 test determinant -v^186
+ok   six-ended test on V, 35 by 35 determinant v^58
+ok   six-ended basis on H, 191 by 191 block determinant v^814
+All checks passed

@@ -1,0 +1,1 @@
+inverse: 961 Schur: 3999 output labels <=5: 3511
