@@ -2,7 +2,7 @@
 
 [Lecture notes (PDF)](Webs_tilting.pdf) · [Project page](https://www.dtubbenhauer.com/web-tilting.html) · [TeX source](paper/main.tex) · [Computations](code/README.md)
 
-**Daniel Tubbenhauer** · The University of Sydney · Version 1.0, 28 December 2026 · arXiv forthcoming
+**Daniel Tubbenhauer** · The University of Sydney · Version 1.0, 28 December 2026 · arXiv [https://arxiv.org/abs/2612.45683](https://arxiv.org/abs/2612.45683)
 
 <img align="right" width="188" src="figures/cover.png" alt="Oriented SL₃ web on the cover, with six hexagons around a seventh."/>
 
